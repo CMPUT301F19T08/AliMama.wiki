@@ -11,7 +11,7 @@
 --- This screen displays the participants moods as well as their friends moods sorted by date and time, in reverse chronological order (most recent coming first). On the participants on MoodEvent history they can also search by emotional state. They can also edit/view or delete a mood from their history by clicking on the edit or delete button respectively. From this screen they can also add a mood by clicking the add button in the bottom right corner. For viewing the friends MoodEvent history it is only in a read-only state and cannot be modified by the participant.
 
 4. Participant Friend Screen
---- On this screen we can see who the participants friends are as well as add other existing participants and see pending friend requests from others. 
+--- On this screen we can see who the participants friends are as well as add other existing participants and see pending friend requests from others. We can also add other participants by searching for their username.
 
 5. Map View Of MoodEvent History Screen
 --- On this screen we can see either a map of our MoodEvents and where they were located. On a seperate tab we can also see the participants friends MoodEvent history and where they were located.
