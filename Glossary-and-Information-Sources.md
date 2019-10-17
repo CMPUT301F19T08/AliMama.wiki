@@ -35,5 +35,6 @@
 
 # License
 This Repository is under Apache License 2.0. 
+- License Content: https://github.com/CMPUT301F19T08/AliMama/blob/master/LICENSE
  
 
