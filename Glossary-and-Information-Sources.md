@@ -28,6 +28,10 @@
 9. **Friend Request**
 - A message sent from the current participant to other participants on the application to request permission on viewing their History of MoodEvent.
 
+# Links to Competitive Products
+- https://play.google.com/store/apps/details?id=diary.questions.mood.tracker&hl=en
+- https://play.google.com/store/apps/details?id=net.daylio&hl=en
+- https://play.google.com/store/apps/details?id=my.tracker&hl=en
 
 # License
 This Repository is under Apache License 2.0. 
