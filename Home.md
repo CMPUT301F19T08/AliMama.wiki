@@ -6,3 +6,4 @@ Project Part 2 Documents<br/>
 [UML Diagram](https://github.com/CMPUT301F19T08/AliMama/blob/master/doc/UML%20Diagram.jpeg)<br/>
 [Glossary](https://github.com/CMPUT301F19T08/AliMama/wiki/Glossary-and-Information-Sources)<br/>
 
+
