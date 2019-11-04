@@ -15,7 +15,7 @@
 - As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation. 
 
 
-### In order to implement the above user stories: 
+### Rationale: 
 - [ ] **Requires a MoodEvent Model class**; The required instance variables of the class are as follows: 
 - date (Date) not null, 
 - emotionalState (String) not null, 
@@ -26,28 +26,12 @@
 
 - [ ] Requires encapulation to ensure data integrity; getters and setters of instance variables should be implemented.
 
-## Database Utility Class ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
-
-**Database Implementation :**
-- [ ] requires a Mood History Database  with tables as follows: 
-- a table that records All MoodEvents associated with a participant, primary key : username
-- a table that stores participant authentication information, primary key : username 
-- a table that stores all participants relationship, primary key : username 
-- a table that stores all pending Friend Requests of a participants. 
-- [ ] a static class with name "Database" should be implemented in the project with class methods as follows: 
-- authenticateParticipant
-- retrieveAllMoodEventOfAParticipant
-- retrieveFriendRequestOfAParticipant
-- retrieveAllParticipantsOpenToFollow
-- retrieveGeolocationOfMoodEventsOfAParticipant
-- more to come ...
-
-
 ## Participant Login/ Signup Screen ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
-
 
 **US 03.01.01** Story Point: 3 risk Level: medium
 - As a user, I want a profile with a unique username. 
+
+### Rationale: 
 - [ ] requires an **Android Activity and its corresponding layout xml** which serves two purposes:  as an login screen; as a new participant signup screen.
 #### Layout Design 
 - [ ] the layout should contains the following Widgets:
@@ -74,7 +58,7 @@
 - As a participant, I want to edit the details of a given mood event of mine. 
 
 
-### In order to implement the above two user stories: 
+### Rationale: 
 - [ ] Requires an **Android Activity and its corresponding layout xml**.
 - The activity and the layout serves two purposes: to Allow participant Add a new MoodEvent and Edit an existing MoodEvent. 
 #### Layout Design
@@ -104,7 +88,7 @@
 **US 04.02.01** Story Point: 1 risk Level: low 
 - As a participant, I want to filter my mood history list to show only mood events with a particular emotional state.
 
-### In order to implement the above user stories:
+### Rationale:
 - [ ] Requires an **Android Activity and its corresponding layout xml** which serves two purposes: Display Mood History of the Participant; Display Mood History of the Participants that the current participant follow. 
 #### Layout Design
 - [ ] The layout should be in a tabbed layout with the following two tab:
@@ -124,7 +108,7 @@
 **US 05.02.01** Story Point: 2 risk Level: medium 
 - As a participant, I want to grant another participant permission to follow my most recent mood event. 
 
-### In order to implement the above user stories:
+### Rationale:
 - [ ] Requires an **Android Activity and its corresponding layout xml** that serves two purposes: display a list of pending friend requests; display a list of participants open to follow. 
 #### Layout Design 
 - [ ] the layout xml should contain a tabbed layout which contains three tabs: view existing friends tab, approving friend requests tab and view list of participants to follow tab. Should allow participants to switch among the three. 
@@ -144,7 +128,7 @@
 **US 06.03.01** Story Point: 3 risk Level: high 
 - As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations). 
 
-### In order to implement the above user stories: 
+### Rationale: 
 - [ ] Requires an **Android Activity and its corresponding layout xml** that serves two purposes: 
 display participant's own mood event on map; display the mood events from the participant's mood following list
 
@@ -154,6 +138,21 @@ display participant's own mood event on map; display the mood events from the pa
 - [ ] a button at the bottom left corner which when pressed, directs participant to Home Screen.
 
 
+## Database Utility Class ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+
+**Database Implementation :**
+- [ ] requires a Mood History Database  with tables as follows: 
+- a table that records All MoodEvents associated with a participant, primary key : username
+- a table that stores participant authentication information, primary key : username 
+- a table that stores all participants relationship, primary key : username 
+- a table that stores all pending Friend Requests of a participants. 
+- [ ] a static class with name "Database" should be implemented in the project with class methods as follows: 
+- authenticateParticipant
+- retrieveAllMoodEventOfAParticipant
+- retrieveFriendRequestOfAParticipant
+- retrieveAllParticipantsOpenToFollow
+- retrieveGeolocationOfMoodEventsOfAParticipant
+- more to come ...
 
 ## Home Screen: ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
 
