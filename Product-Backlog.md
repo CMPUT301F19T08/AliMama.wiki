@@ -16,7 +16,7 @@
 
 
 ### Rationale: 
-- [ ] **Requires a MoodEvent Model class**; The required instance variables of the class are as follows: 
+- [ ] Requires a MoodEvent Model class; The required instance variables of the class are as follows: 
 - date (Date) not null, 
 - emotionalState (String) not null, 
 - reasonInText (String <= 20 Characters) nullable, 
