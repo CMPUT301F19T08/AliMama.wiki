@@ -7,6 +7,7 @@
 - Product Backlog - Xuechun
 - Glossary And Information Sources - Xuechun, Melisse
 ### PART 3
+- For details: https://github.com/CMPUT301F19T08/AliMama/projects/2
 - Database and Participant Login/ Signup Screen: Xuechun
 - Add/View/Edit MoodEvent Screen, MoodEvent History Screen: Melisse, Xinjian, Xuechun
 - Set up Google Map for Add/View/Edit MoodEvent Screen, View Mood History on Map View Screen: Shelly
