@@ -8,6 +8,6 @@ Team 08's Project for CMPUT 301
 [Division of Work](https://github.com/CMPUT301F19T08/AliMama/blob/master/doc/Project%20Task%20Division.md)
 
 ## Product Backlog
-Project Part 3: [Board](https://github.com/CMPUT301F19T08/AliMama/projects/2)
+Project Part 3: [Board](https://github.com/CMPUT301F19T08/AliMama/projects/2)<br/>
 Project Part 2: [Details](https://github.com/CMPUT301F19T08/AliMama/blob/master/doc/Product%20Backlog.md)<br/>
 
