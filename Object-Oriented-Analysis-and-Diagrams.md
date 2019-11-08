@@ -1,1 +1,2 @@
-![uml](https://github.com/CMPUT301F19T08/AliMama/blob/master/doc/UML%20-%20Part%203-1.png)
+![uml](https://github.com/CMPUT301F19T08/AliMama/blob/master/doc/UML%20-%20Part%203-1.png)<br/>
+[See Full Image here](https://github.com/CMPUT301F19T08/AliMama/blob/master/doc/UML%20-%20Part%203-1.png)
