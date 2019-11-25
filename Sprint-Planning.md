@@ -1,4 +1,7 @@
+# Sprint Planning
+## Quick Access
 [Group Meeting](#Group-meeting)
+
 [Division of Work](#Division-of-work)
 
 ## Group meeting
@@ -18,55 +21,51 @@
 | Update User Interface Mockups and Storyboard Sequences| ✓ |
 | Update Sprint Planning and Reviews | ✓ |
 | Update Product Backlog  | ✓ |
-| Update UML Diagram | In Progress. Will continue working on next day |
-| Finish the coding part for US 03.01.01 | ✓ |
-| Finish the coding part for Geolocation and Maps | In Progress. Will continue working on next day |
-| Finish the coding part for Moods and Mood History | In Progress. Will continue working on next day |
-| Finish the coding part for Mood Following and Sharing | In Progress. Will continue working on next day |
+| Update UML Diagram | In Progress |
+| Coding part for US 03.01.01 | ✓ |
+| Coding part for Geolocation and Maps | In Progress |
+| Coding part for Moods and Mood History | In Progress |
+| Coding part for Mood Following and Sharing | In Progress |
 
-(Geolocation and Maps coding parts include US 06.01.01, US 06.02.01, and US 06.03.01)
+(**Geolocation and Maps coding parts **include US 06.01.01, US 06.02.01, and US 06.03.01)
 
-(Moods and Mood History coding parts include US 01.01.01, US 01.02.01, US 01.03.01, US 01.04.01, US 01.05.01, US 02.01.01, US 02.02.01, US 02.03.01, US 04.01.01,US 04.02.01)
+(**Moods and Mood History coding parts** include US 01.01.01, US 01.02.01, US 01.03.01, US 01.04.01, US 01.05.01, US 02.01.01, US 02.02.01, US 02.03.01, US 04.01.01,US 04.02.01)
 
-(Mood Following and Sharing coding parts include US 05.01.01, US 05.02.01, US 05.03.01)
+(**Mood Following and Sharing coding parts** include US 05.01.01, US 05.02.01, US 05.03.01)
 
 ### November 5, 2019
 | Planning  | Actual Progress |
 | ------------- | ------------- |
-| Update UML Diagram | In Progress. Will continue working on next day |
-| Finish the coding part for Geolocation and Maps | In Progress. Will continue working on next day |
-| Finish the coding part for Moods and Mood History | In Progress. Will continue working on next day |
-| Finish the coding part for Mood Following and Sharing | In Progress. Will continue working on next day |
-
-(Geolocation and Maps coding parts include US 06.01.01, US 06.02.01, and US 06.03.01)
-
-(Moods and Mood History coding parts include US 01.01.01, US 01.02.01, US 01.03.01, US 01.04.01, US 01.05.01, US 02.01.01, US 02.02.01, US 02.03.01, US 04.01.01,US 04.02.01)
-
-(Mood Following and Sharing coding parts include US 05.01.01, US 05.02.01, US 05.03.01)
+| Update UML Diagram | In Progress |
+| Finish the coding part for Geolocation and Maps | In Progress |
+| Finish the coding part for Moods and Mood History | In Progress |
+| Finish the coding part for Mood Following and Sharing | In Progress |
 
 ### November 6, 2019
 
 | Planning  | Actual Progress |
 | ------------- | ------------- |
-| Update UML Diagram | In Progress. Will continue working on next day |
+| Update UML Diagram | In Progress |
 | Finish the coding part for Geolocation and Maps | ✓ |
 | Finish the coding part for Moods and Mood History | ✓ |
 | Finish the coding part for Mood Following and Sharing | ✓ |
-
-(Geolocation and Maps coding parts include US 06.01.01, US 06.02.01, and US 06.03.01)
-
-(Moods and Mood History coding parts include US 01.01.01, US 01.02.01, US 01.03.01, US 01.04.01, US 01.05.01, US 02.01.01, US 02.02.01, US 02.03.01, US 04.01.01,US 04.02.01)
-
-(Mood Following and Sharing coding parts include US 05.01.01, US 05.02.01, US 05.03.01)
 
 ### November 7, 2019
 | Planning  | Actual Progress |
 | ------------- | ------------- |
 | Update UML Diagram | ✓ |
-| Javadoc & Test Cases | In Progress. Require each member to finish them at home |
+| Javadoc & Test Cases | In Progress. Require each member to finish them at home  |
 
 ### November 18, 2019
+Discussing the division of work for Project Part 4
+
 ### November 24, 2019
+| Planning  | Actual Progress |
+| ------------- | ------------- |
+| UML Diagrams  | ✓ |
+| Addressing Feedbacks | ✓ |
+| Javadoc & Test cases | In Progress |
+| Update Product Backlog | In Progress |
 
 ## Division of Work
 ### User Stories([Details](https://github.com/CMPUT301F19T08/AliMama/wiki/Product-Backlog))
