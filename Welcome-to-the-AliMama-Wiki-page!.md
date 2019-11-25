@@ -1,4 +1,3 @@
-# Welcome to the AliMama Wiki page!
 Team 08's Project for CMPUT 301 
 
 [License](https://github.com/CMPUT301F19T08/AliMama/blob/master/LICENSE)<br/>
