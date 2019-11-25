@@ -1,5 +1,7 @@
 # Sprint Planning
 ## Quick Access
+[Planning Board](https://github.com/CMPUT301F19T08/AliMama/projects)
+
 [Group Meeting](#Group-meeting)
 
 [Division of Work](#Division-of-work)
