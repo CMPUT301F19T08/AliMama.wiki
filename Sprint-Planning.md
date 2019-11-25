@@ -9,7 +9,10 @@
 
 ## Division of Work
 ### User Stories
-(Including back end development and testcases)
+Including everything related to the user stories (e.g. back-end development, Javadoc and test cases) except for front-end development.
+
+Front-End Development: Zixuan
+ 
 | User Stories  | Xuechun | Xinjian | Melisse | Zixuan | Shelly | Tao |
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- |
 | US 01.01.01: Add a mood event| ✓ | ✓ | ✓ | | | |
@@ -31,17 +34,25 @@
 | US 06.03.01: Map of the user's mood events|  | | | | ✓ | |
 ### Other works:
 #### Project Part 2
-UML Diagrams: Xinjian, Zixuan
-User Interface Mockups: Melisse, Tao, Shelly
-Storyboard Sequence: Shelly
-Product Backlog: Xuechun
-Glossary And Information Sources: Xuechun, Melisse
+|  | Xuechun | Xinjian | Melisse | Zixuan | Shelly | Tao |
+| ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- |
+| UML Diagrams| | ✓ |  | ✓ | | |
+| User Interface Mockups| | | ✓ | | ✓|✓ |
+| Storyboard Sequence| | | | | ✓ | |
+| Product Backlog| ✓ | | | | | |
+| Glossary and Information Sources| ✓ | | ✓ | | | |
+
+
 #### Project Part 3
-Update Glossary And Information Sources: Shelly
-Update UML Diagrams: Xuechun
+|  | Xuechun | Xinjian | Melisse | Zixuan | Shelly | Tao |
+| ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- |
+| Update UML Diagrams| ✓ |  | ✓ |  | | |
+| Update Product Backlog | | | | | ✓ | |
+| Update Sprint Planning | | | | | ✓  | |
+ 
 #### Project Part 4
-Update Glossary And Information Sources: Shelly
-Sprint Planning: Shelly
-Update Product Backlog: Shelly
-Update UML Diagrams: Xuechun
-Front-End Development: Zixuan
+|  | Xuechun | Xinjian | Melisse | Zixuan | Shelly | Tao |
+| ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- |
+| Update UML Diagrams| ✓ |  | |  | | |
+| Update Product Backlog | | | | | ✓ | |
+| Update Sprint Planning | | | | | ✓  | |
