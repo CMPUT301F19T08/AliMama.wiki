@@ -8,7 +8,7 @@
 ### November 24, 2019
 
 ## Division of Work
-### User Stories
+### User Stories([Details](https://github.com/CMPUT301F19T08/AliMama/wiki/Product-Backlog))
 Including everything related to the user stories (e.g. back-end development, Javadoc and test cases) except for front-end development.
 
 Front-End Development: Zixuan
@@ -17,7 +17,7 @@ Front-End Development: Zixuan
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- |
 | US 01.01.01: Add a mood event| ✓ | ✓ | ✓ | | | |
 | US 01.02.01: Consistent emoticons and colors| ✓ | ✓ | | | | |
-| US 01.03.01: View a given mood event| ✓ | | | | | |
+| US 01.03.01: View a mood event| ✓ | | | | | |
 | US 01.04.01: Edit details of a mood event| ✓ | ✓ | ✓ | | | |
 | US 01.05.01: Delete a mood event| ✓ | | | | | |
 | US 02.01.01: Express the reason for a mood event | ✓ | ✓ | ✓ | | | |
