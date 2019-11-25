@@ -118,3 +118,5 @@ Front-End Development: Zixuan
 | Update UML Diagrams| ✓ |  | |  | | |
 | Update Product Backlog | | | | | ✓ | |
 | Update Sprint Planning | | | | | ✓  | |
+| Code Refactoring |✓| | | | | |
+
