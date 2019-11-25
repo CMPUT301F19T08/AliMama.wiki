@@ -34,7 +34,7 @@
 
 - Requires encapsulation to ensure data integrity; getters and setters of instance variables should be implemented.
 
-## Participant Login/Signup Screen
+## [Participant Login/Signup Screen]
 
 | User Story | Requirement | Rationale | Size | Risk | Done |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
