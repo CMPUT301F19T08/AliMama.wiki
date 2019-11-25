@@ -1,5 +1,5 @@
 ## Quick Access
-[MoodEvent Model Class](#MoodEvent-Model-Class): US 01.01.01; 02.01.01; 02.02.01; 02.03.01; 06.01.01
+[MoodEvent Model Class](#MoodEvent-Model-Class-![#f03c15](https://placehold.it/15/f03c15/000000?text=+)): US 01.01.01; 02.01.01; 02.02.01; 02.03.01; 06.01.01
 
 [Participant Login/ Signup Screen](#Participant-Login/Signup-Screen): US 03.01.01
 
