@@ -115,6 +115,7 @@ Front-End Development: Zixuan
 | Update UML Diagrams| ✓ |  | ✓ |  | | |
 | Update Product Backlog | | | | | ✓ | |
 | Update Sprint Planning | | | | | ✓  | |
+| User Stories Implementation |✓ | ✓|✓ |✓| ✓| ✓|
 | Intent Tests & Unit Tests |✓ | ✓|✓ |✓| ✓| ✓|
  
 #### Project Part 4
@@ -123,6 +124,7 @@ Front-End Development: Zixuan
 | Update UML Diagrams| ✓ |  | |  | | |
 | Update Product Backlog | | | | | ✓ | |
 | Update Sprint Planning | | | | | ✓  | |
+| User Stories Implementation |✓ | ✓|✓ |✓| ✓| ✓|
 | Code Refactoring |✓| | | | | |
 | UI Redesign | | | |✓| | |
 | Bug Fixing |✓ | ✓|✓ |✓| ✓| ✓|
