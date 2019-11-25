@@ -7,7 +7,7 @@
 
 [![#c5f015](https://placehold.it/15/c5f015/000000?text=+) MoodEvent History Screen](#MoodEvent-History-Screen) : US 01.05.01; 04.01.01; 04.02.01; 05.03.01
 
-[![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Add Friends & View Pending Friend Requests Screen](#Add-Friends&View-Pending-Friend-Requests-Screen): US 05.01.01; 05.02.01
+[![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Add Friends & View Pending Friend Requests Screen](#add-friends--view-pending-friend-requests-screen): US 05.01.01; 05.02.01
 
 [![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Map View Of MoodEvent History Screen](#Map-View-Of-MoodEvent-History-Screen): US 06.02.01; 06.03.01
 
