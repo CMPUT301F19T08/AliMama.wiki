@@ -4,7 +4,7 @@ Details: [Planning Board](https://github.com/CMPUT301F19T08/AliMama/projects)
 
 Group Meeting: [Group Meeting](#Group-meeting)
 
-Division of Work: [Division of Work](#Division-of-work)
+Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-works)
 
 ## Group meeting
 ### October 6, 2019
