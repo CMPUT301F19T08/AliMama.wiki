@@ -1,13 +1,13 @@
 ## Quick Access
 [![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MoodEvent Model Class](#MoodEvent-Model-Class): US 01.01.01; 02.01.01; 02.02.01; 02.03.01; 06.01.01
 
-[![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Participant Login/Signup Screen](#Participant-Login-Signup-Screen): US 03.01.01
+[![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Participant Login/Signup Screen](#Participant-LoginSignup-Screen): US 03.01.01
 
-[![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Add/View/Edit MoodEvent Screen](#Add-View-Edit-MoodEvent-Screen): US 01.02.01; 01.03.01; 01.04.01
+[![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Add/View/Edit MoodEvent Screen](#AddViewEdit-MoodEvent-Screen): US 01.02.01; 01.03.01; 01.04.01
 
 [![#c5f015](https://placehold.it/15/c5f015/000000?text=+) MoodEvent History Screen](#MoodEvent-History-Screen) : US 01.05.01; 04.01.01; 04.02.01; 05.03.01
 
-[![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Add Friends & View Pending Friend Requests Screen](#Add-Friends-&-View-Pending-Friend-Requests-Screen): US 05.01.01; 05.02.01
+[![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Add Friends & View Pending Friend Requests Screen](#Add-Friends&View-Pending-Friend-Requests-Screen): US 05.01.01; 05.02.01
 
 [![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Map View Of MoodEvent History Screen](#Map-View-Of-MoodEvent-History-Screen): US 06.02.01; 06.03.01
 
@@ -34,7 +34,7 @@
 
 - Requires encapsulation to ensure data integrity; getters and setters of instance variables should be implemented.
 
-## [Participant Login/Signup Screen]
+## Participant Login/Signup Screen
 
 | User Story | Requirement | Rationale | Size | Risk | Done |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
