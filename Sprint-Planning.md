@@ -111,6 +111,7 @@ Front-End Development: Zixuan
 | Update UML Diagrams| ✓ |  | ✓ |  | | |
 | Update Product Backlog | | | | | ✓ | |
 | Update Sprint Planning | | | | | ✓  | |
+| Intent Tests & Unit Tests |✓ | ✓|✓ |✓| ✓| ✓|
  
 #### Project Part 4
 |  | Xuechun | Xinjian | Melisse | Zixuan | Shelly | Tao |
@@ -119,4 +120,7 @@ Front-End Development: Zixuan
 | Update Product Backlog | | | | | ✓ | |
 | Update Sprint Planning | | | | | ✓  | |
 | Code Refactoring |✓| | | | | |
+| UI Redesign | | | |✓| | |
+| Bug Fixing |✓ | ✓|✓ |✓| ✓| ✓|
+| Intent Tests & Unit Tests |✓ | ✓|✓ |✓| ✓| ✓|
 
