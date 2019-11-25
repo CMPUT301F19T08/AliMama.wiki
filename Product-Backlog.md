@@ -15,7 +15,7 @@
 
 ## MoodEvent Model Class
 
-| US | Requirement | Rationale | Size | Risk | Done |
+| User Story | Requirement | Rationale | Size | Risk | Done |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 02.03.01 | To specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd | Users are able to record their social situation when they think their emotional status is related to their social situation | 1 | Low | ✓ |
 | 02.01.01 | To express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words) | Users are able to record the reason why they are in the emotional status they recorded when they think it's necessary to explain | 1 | Low | ✓ |
