@@ -1,6 +1,21 @@
+## Quick Access
+[MoodEvent Model Class](#MoodEvent-Model-Class): US 01.01.01; 02.01.01; 02.02.01; 02.03.01; 06.01.01
+
+[Participant Login/ Signup Screen](#Participant-Login/Signup-Screen): US 03.01.01
+
+[Add/View/Edit MoodEvent Screen](#Add/View/Edit-MoodEvent-Screen): US 01.02.01; 01.03.01; 01.04.01
+
+[MoodEvent History Screen](#MoodEvent-History-Screen) : US 01.05.01; 04.01.01; 04.02.01; 05.03.01
+
+[Add Friends & View Pending Friend Requests Screen](#Add-Friends-&-View-Pending-Friend-Requests-Screen): US 05.01.01; 05.02.01
+
+[Map View Of MoodEvent History Screen](#Map-View-Of-MoodEvent-History-Screen): US 06.02.01; 06.03.01
+
+[Home Screen](#Home Screen)
+
 ## MoodEvent Model Class ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
-| User Story | Requirement | Rationale | Size | Risk | Done |
+| US | Requirement | Rationale | Size | Risk | Done |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 02.03.01 | To specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd | | 1 | Low | ✓ |
 | 02.01.01 | To express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words) |  | 1 | Low | ✓ |
@@ -17,9 +32,9 @@
 - socialSituation (String : "alone", "with one other person", "with two to several ppl", "with a crowd") nullable, 
 - locationOfMoodEvent (Geolocation, retrieve from GPS) nullable.
 
-- Requires encapulation to ensure data integrity; getters and setters of instance variables should be implemented.
+- Requires encapsulation to ensure data integrity; getters and setters of instance variables should be implemented.
 
-## Participant Login/ Signup Screen ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## Participant Login/Signup Screen ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 | User Story | Requirement | Rationale | Size | Risk | Done |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -106,7 +121,7 @@
 | 06.02.01 |to see a map of the mood events (showing their emotional states) from mood history list (that have locations) | | 3 | high | ✓ |
 | 06.03.01 | to see a map of the mood events (showing their emotional states and the username) from the user's mood following list (that have locations) | | 3 | high | ✓ |
 
-### Rationale 
+### Other Important Information 
 - Requires an **Android Activity and its corresponding layout xml** that serves two purposes: 
 display participant's own mood event on map; display the mood events from the participant's mood following list
 
