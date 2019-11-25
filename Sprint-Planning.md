@@ -1,4 +1,6 @@
 [Group Meeting](#Group-meeting)
+[Division of Work](#Division-of-work)
+
 ## Group meeting
 ### October 6, 2019
 | Planning  | Actual Progress |
