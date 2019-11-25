@@ -68,6 +68,10 @@ Discussing the division of work for Project Part 4
 | Addressing Feedbacks | ✓ |
 | Javadoc & Test cases | In Progress |
 | Update Product Backlog | In Progress |
+| UI Re-design | ✓ |
+| Code Refactoring | ✓ |
+| Bug Fixing | ✓ |
+
 
 ## Division of Work
 ### User Stories([Details](https://github.com/CMPUT301F19T08/AliMama/wiki/Product-Backlog))
