@@ -23,7 +23,7 @@
 | 06.01.01 | To optionally attach my current location to a mood event | Users are able to record the address since their emotional status may be affected by the environment | 1 | Low | ✓ |
 | 01.01.01 | To add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation | It's convenient for users to record all information they need in one event/one page | 1 | Low | ✓ |
 
-### Other Important Information
+### Rationale
 - **Requires a MoodEvent Model class**; The required instance variables of the class are as follows: 
 - date (Date) not null, 
 - emotionalState (String) not null, 
@@ -40,7 +40,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 03.01.01 | A profile with a unique username; requires an **Android Activity and its corresponding layout xml** which serves two purposes: as an login screen; as a new participant signup screen| Users can search or communicate with other users. It's not easy for users to do that if duplicate usernames exist| 3 | medium | ✓ |
 
-#### Other Important Information
+#### Rationale
 - the layout should contains the following Widgets:
 - An Image View displaying Logo (Project Name)
 - An Edit Text view for Username 
@@ -59,7 +59,7 @@
 | 01.03.01 | to view a given mood event and all its available details | Users may want to view the details of a mood event they've recorded before | 1 | low | ✓ |
 | 01.04.01 | to edit the details of a given mood event of the user | Users may want to change the details of a mood event they've recorded before| 1 | low | ✓ |
 
-### Other Important Information 
+### Rationale
 - Requires an **Android Activity and its corresponding layout xml**.
 - The activity and the layout serves two purposes: to Allow participant Add a new MoodEvent and Edit an existing MoodEvent. 
 
@@ -85,7 +85,7 @@
 | 04.01.01 | to view as a list mood history, sorted by date and time, in reverse chronological order | Without a  mood event history list, users can't view their mood events. If users couldn't view their mood events, it'll be meaningless to record a mood event. Sorting in reverse chronological order helps user to view and to organize their mood event | 1 | low | ✓ |
 | 04.02.01 | to filter mood history list to show only mood events with a particular emotional state | It's convenient for users to differentiate mood events and search mood events by emoticons  | 1 | low | ✓ |
 
-### Other Important Information
+### Rationale
 - Requires an **Android Activity and its corresponding layout xml** which serves two purposes: Display Mood History of the Participant; Display Mood History of the Participants that the current participant follow. 
 #### Layout Design
 - The layout should be in a tabbed layout with the following two tabs:
@@ -104,7 +104,7 @@
 | 05.01.01 | to ask another participant to follow their most recent mood event | User can view other's mood event while protecting other users' privacy (must have permission to view) | 2 | medium | ✓ |
 | 05.02.01 | to grant another participant permission to follow the user's most recent mood event | Others can view user's mood event while protecting users' privacy (must have permission to view)  | 2 | medium | ✓ |
 
-### Other Important Information
+### Rationale
 - Requires an **Android Activity and its corresponding layout xml** that serves two purposes: display a list of pending friend requests; display a list of participants open to follow. 
 #### Layout Design 
 - the layout xml should contain a tabbed layout that contains three tabs: view existing friends tab, approving friend requests tab and view list of participants to follow tab. Should allow participants to switch among the three. 
@@ -121,7 +121,7 @@
 | 06.02.01 |to see a map of the mood events (showing their emotional states) from mood history list (that have locations) | Users can have a quick view of mood event and the place of occurrence  | 3 | high | ✓ |
 | 06.03.01 | to see a map of the mood events (showing their emotional states and the username) from the user's mood following list (that have locations) | Users can have a quick view of their friend's mood event and the place of occurrence  | 3 | high | ✓ |
 
-### Other Important Information 
+### Rationale
 - Requires an **Android Activity and its corresponding layout xml** that serves two purposes: 
 display participant's own mood event on map; display the mood events from the participant's mood following list
 
@@ -134,7 +134,7 @@ display participant's own mood event on map; display the mood events from the pa
 
 ## Home Screen
 
-### Other Important Information
+### Rationale
 - Requires an **Activity and its corresponding layout xml** which serves as a Home screen (portal) to all other functionalities.
 #### Layout Design
 - the layout should be in constraint layout which contains several buttons as follows:
