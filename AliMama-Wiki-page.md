@@ -1,6 +1,7 @@
 Welcome to the AliMama Wiki page!
 ## Project Summary
-AliMama is a project for the University of Alberta's CMPUT 301. This android mobile application allows users to post, track, and share their moods to assist in understanding the emotional states and triggers of individuals and groups. To use this app, simply git clone this repository and run it.
+AliMama is a project for the University of Alberta's CMPUT 301 developed by the following students: Xuechun, Melisse, Zixuan, Tao, Xinjian, and Shelly.
+This android mobile application allows users to post, track, and share their moods to assist in understanding the emotional states and triggers of individuals and groups. To use this app, simply git clone this repository and run it.
 
 [License](https://github.com/CMPUT301F19T08/AliMama/blob/master/LICENSE)<br/>
 [UML Diagram](https://github.com/CMPUT301F19T08/AliMama/blob/master/doc/UML%20Part4.pdf)<br/>
