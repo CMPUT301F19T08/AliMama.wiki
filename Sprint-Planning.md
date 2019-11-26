@@ -77,7 +77,7 @@ Discussing the division of work for Project Part 4
 ### User Stories([Details](https://github.com/CMPUT301F19T08/AliMama/wiki/Product-Backlog))
 Including everything related to the user stories (e.g. back-end development, Javadoc and test cases) except for front-end development.
 
-Front-End Development: Zixuan
+Front-End Development: Zixuan, Shelly
  
 | User Stories  | Xuechun | Xinjian | Melisse | Zixuan | Shelly | Tao |
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- |
@@ -126,7 +126,7 @@ Front-End Development: Zixuan
 | Update Sprint Planning | | | | | ✓  | |
 | User Stories Implementation |✓ | ✓|✓ |✓| ✓| ✓|
 | Code Refactoring |✓| | | | | |
-| UI Redesign | | | |✓| | |
+| UI Redesign | | | |✓|✓ | |
 | Bug Fixing |✓ | ✓|✓ |✓| ✓| ✓|
 | Intent Tests & Unit Tests |✓ | ✓|✓ |✓| ✓| ✓|
 
