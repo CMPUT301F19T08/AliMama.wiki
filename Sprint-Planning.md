@@ -135,7 +135,7 @@ Discussing the division of work for Project Part 4
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Updated Product backlog, sprint planning. Updated UI for the program | Update UI for the program | Nothing is blocking me at the moment |
-| Xuechun | Done UML, code refactoring into MVP. bug fixing for Participant login and Home screen | gonna finish off javadoc and unit testing on model classes  | too much Javadoc to write |
+| Xuechun | Done UML, code refactoring into MVP. Done bug fixing for Participant login and Home screen | gonna finish off Javadoc and unit testing on model classes  | too much Javadoc to write |
 | Melisse |  |  |  |
 | Tao |  |  |  |
 | Zixuan |  |  |  |
