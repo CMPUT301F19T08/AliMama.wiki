@@ -21,7 +21,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Finished User Interface Mockups with Melisse and Tao | Finish the storyboard | I've never done a storyboard before so I actually have no idea what should I do  |
-| Xuechun |  |   |  |
+| Xuechun | I am in progress on Product Backlog and done Glossary Page | I am gonna finish Product Backlog | Not sure what story point is, need to find out |
 | Melisse |  |  |  |
 | Tao |  |  |  |
 | Zixuan |  |  |  |
@@ -35,7 +35,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Update Sprint Planning and Reviews | ✓ |
 | Update Product Backlog  | ✓ |
 | Update UML Diagram | In Progress |
-| Coding part for US 03.01.01 | ✓ |
+| Coding part for US 03.01.01 (Participant Login Screen & Home Screen) | ✓ |
 | Coding part for Geolocation and Maps | In Progress |
 | Coding part for Moods and Mood History | In Progress |
 | Coding part for Mood Following and Sharing | In Progress |
@@ -51,7 +51,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Updated the User Interface Mockups, Storyboard Sequence, and Product Backlog | Finish the coding part for Geolocation and Maps | Google Map API |
-| Xuechun |  |   |  |
+| Xuechun | I finished coding part for Participant Login Screen and wrote functionalities that require database operations |  I am going to finish updating UML | Nothing is blocking me at this moment  |
 | Zixuan |  |  |  |
 
 
@@ -68,7 +68,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Finished the set up of google map API | Connect map to firebase | how to connect maps to firebase |
-| Xuechun |  |   |  |
+| Xuechun | I am in progress updating UML |  I am gonna finish off UML updates, two more activities left | Nothing is blocking me currently |
 | Zixuan |  |  |  |
 
 
@@ -86,7 +86,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Connected map to firebase. Finished the coding part for geolocation and maps | Test the geolocation and maps part | Nothing is blocking me at the moment |
-| Xuechun |  |   |  |
+| Xuechun | Finished UML updates, merged all branches into Master and did a bit testing |  Proofreading on UML | Nothing is blocking me  |
 | Zixuan |  |  |  |
 
 
@@ -101,7 +101,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Updated Javadoc and test case for geolocation maps part | Continue working on updating | UI test for geolocation & maps part |
-| Xuechun |  |   |  |
+| Xuechun | done with UML, done Java doc but in progres with Intent testing on Participant Login Screen and Home Screen | going to finish off Intent testing on the two screens  | Robotium kinda takes time to figure |
 | Melisse |  |  |  |
 | Tao |  |  |  |
 | Zixuan |  |  |  |
@@ -115,7 +115,7 @@ Discussing the division of work for Project Part 4
 
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
-| Xuechun |  |   |  |
+| Xuechun | Decided I will be refactoring the code, and update UML. Decided MVP design pattern should be used for the project.  |  going to refactor the code into MVP and update UML |  No idea how to apply MVP| 
 | Zixuan |  |  |  |
 
 
@@ -135,7 +135,7 @@ Discussing the division of work for Project Part 4
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Updated Product backlog, sprint planning. Updated UI for the program | Update UI for the program | Nothing is blocking me at the moment |
-| Xuechun |  |   |  |
+| Xuechun | Done UML, code refactoring into MVP. bug fixing for Participant login and Home screen | gonna finish off javadoc and unit testing on model classes  | too much Javadoc to write |
 | Melisse |  |  |  |
 | Tao |  |  |  |
 | Zixuan |  |  |  |
