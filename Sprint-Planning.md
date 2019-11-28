@@ -20,7 +20,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
-| Shelly  | I finished User Interface Mockups with Melisse and Tao | Finished the storyboard | I've never done a storyboard before so I actually have no idea what should I do  |
+| Shelly  | Finished User Interface Mockups with Melisse and Tao | Finish the storyboard | I've never done a storyboard before so I actually have no idea what should I do  |
 | Xuechun |  |   |  |
 | Melisse |  |  |  |
 | Tao |  |  |  |
@@ -50,7 +50,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
-| Shelly  | I update the User Interface Mockups, Storyboard Sequence, and Product Backlog | Finish the coding part for Geolocation and Maps | Google Map API |
+| Shelly  | Updated the User Interface Mockups, Storyboard Sequence, and Product Backlog | Finish the coding part for Geolocation and Maps | Google Map API |
 | Xuechun |  |   |  |
 | Zixuan |  |  |  |
 
@@ -67,7 +67,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
-| Shelly  | Finish the set up of google map API | Connect map to firebase | how to connect maps to firebase |
+| Shelly  | Finished the set up of google map API | Connect map to firebase | how to connect maps to firebase |
 | Xuechun |  |   |  |
 | Zixuan |  |  |  |
 
@@ -85,7 +85,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
-| Shelly  | Connect map to firebase. Finish the coding part for geolocation and maps | test the geolocation and maps part | Nothing is blocking me at the moment |
+| Shelly  | Connected map to firebase. Finished the coding part for geolocation and maps | Test the geolocation and maps part | Nothing is blocking me at the moment |
 | Xuechun |  |   |  |
 | Zixuan |  |  |  |
 
@@ -100,7 +100,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
-| Shelly  | Update Javadoc and test case for geolocation maps part | continue working on updating | UI test for geolocation & maps part |
+| Shelly  | Updated Javadoc and test case for geolocation maps part | Continue working on updating | UI test for geolocation & maps part |
 | Xuechun |  |   |  |
 | Melisse |  |  |  |
 | Tao |  |  |  |
@@ -134,7 +134,7 @@ Discussing the division of work for Project Part 4
 
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
-| Shelly  | Update Product backlog, sprint planning. Update UI for the program | Update UI for the program | Nothing is blocking me at the moment |
+| Shelly  | Updated Product backlog, sprint planning. Update UI for the program | Update UI for the program | Nothing is blocking me at the moment |
 | Xuechun |  |   |  |
 | Melisse |  |  |  |
 | Tao |  |  |  |
