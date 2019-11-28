@@ -136,6 +136,7 @@ Discussing the division of work for Project Part 4
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Updated Product backlog, sprint planning. Updated UI for the program | Update UI for the program | Nothing is blocking me at the moment |
 | Xuechun | Done UML, code refactoring into MVP. Done bug fixing for Participant login and Home screen | gonna finish off Javadoc and unit testing on model classes  | too much Javadoc to write |
+| Xinjiain | Did javadoc for the Mood History, Add/Edit Mood and part of mood test. | Finish javadoc and testing. | Don't know how to do unit test. |
 | Melisse |  |  |  |
 | Tao |  |  |  |
 | Zixuan |  |  |  |
@@ -196,7 +197,7 @@ Front-End Development: Zixuan, Shelly
 | User Stories Implementation |✓ | |✓ |✓| ✓| ✓|
 | Code Refactoring |✓| | | | | |
 | UI Redesign | | | |✓|✓ | |
-| Bug Fixing |✓ | |✓ |✓| ✓| ✓|
-| Intent Tests & Unit Tests |✓ | |✓ |✓| ✓| ✓|
+| Bug Fixing |✓ |✓ |✓ |✓| ✓| ✓|
+| Intent Tests & Unit Tests |✓ |✓ |✓ |✓| ✓| ✓|
 | Java Doc |✓ | ✓|✓ |✓| ✓| ✓|
 
