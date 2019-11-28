@@ -117,6 +117,7 @@ Front-End Development: Zixuan, Shelly
 | Update Sprint Planning | | | | | ✓  | |
 | User Stories Implementation |✓ | ✓|✓ |✓| ✓| ✓|
 | Intent Tests & Unit Tests |✓ | ✓|✓ |✓| ✓| ✓|
+| Java Doc |✓ | ✓|✓ |✓| ✓| ✓|
  
 #### Project Part 4
 |  | Xuechun | Xinjian | Melisse | Zixuan | Shelly | Tao |
@@ -127,6 +128,7 @@ Front-End Development: Zixuan, Shelly
 | User Stories Implementation |✓ | ✓|✓ |✓| ✓| ✓|
 | Code Refactoring |✓| | | | | |
 | UI Redesign | | | |✓|✓ | |
-| Bug Fixing |✓ | ✓|✓ |✓| ✓| ✓|
-| Intent Tests & Unit Tests |✓ | ✓|✓ |✓| ✓| ✓|
+| Bug Fixing |✓ | |✓ |✓| ✓| ✓|
+| Intent Tests & Unit Tests |✓ | |✓ |✓| ✓| ✓|
+| Java Doc |✓ | ✓|✓ |✓| ✓| ✓|
 
