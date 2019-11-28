@@ -13,6 +13,6 @@ This android mobile application allows users to post, track, and share their moo
 ## Sprint Planning
 [Planning Board](https://github.com/CMPUT301F19T08/AliMama/projects/5)<br/>
 [Division of Work](https://github.com/CMPUT301F19T08/AliMama/wiki/Sprint-Planning#division-of-work)<br/>
-[Group Meeting Recording](https://github.com/CMPUT301F19T08/AliMama/wiki/Sprint-Planning#group-meeting)<br/>
+[Group Meeting Recording/Sprint Review](https://github.com/CMPUT301F19T08/AliMama/wiki/Sprint-Planning#group-meeting)<br/>
 ## Product Backlog
 [Overview](https://github.com/CMPUT301F19T08/AliMama/wiki/Product-Backlog)
