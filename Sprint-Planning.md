@@ -86,7 +86,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Connected map to firebase. Finished the coding part for geolocation and maps | Test the geolocation and maps part | Nothing is blocking me at the moment |
-| Xuechun | Finished UML updates, merged all branches into Master and did a bit testing |  Proofreading on UML | Nothing is blocking me  |
+| Xuechun | Finished UML updates, need to proofread though, merged all branches into Master and did a bit testing |  Proof-reading on UML | Nothing is blocking me  |
 | Zixuan |  |  |  |
 
 
@@ -101,7 +101,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Updated Javadoc and test case for geolocation maps part | Continue working on updating | UI test for geolocation & maps part |
-| Xuechun | done with UML, done Java doc but in progres with Intent testing on Participant Login Screen and Home Screen | going to finish off Intent testing on the two screens  | Robotium kinda takes time to figure |
+| Xuechun | done with UML, done Java doc but in progress with Intent testing on Participant Login Screen and Home Screen | going to finish off Intent testing on the two screens  | Robotium kinda takes time to figure |
 | Melisse |  |  |  |
 | Tao |  |  |  |
 | Zixuan |  |  |  |
