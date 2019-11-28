@@ -125,7 +125,7 @@ Front-End Development: Zixuan, Shelly
 | Update UML Diagrams| ✓ |  | |  | | |
 | Update Product Backlog | | | | | ✓ | |
 | Update Sprint Planning | | | | | ✓  | |
-| User Stories Implementation |✓ | ✓|✓ |✓| ✓| ✓|
+| User Stories Implementation |✓ | |✓ |✓| ✓| ✓|
 | Code Refactoring |✓| | | | | |
 | UI Redesign | | | |✓|✓ | |
 | Bug Fixing |✓ | |✓ |✓| ✓| ✓|
