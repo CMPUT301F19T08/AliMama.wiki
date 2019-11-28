@@ -13,7 +13,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | UML Diagrams  | ✓ |
 | User Interface Mockups  | ✓ |
 | Storyboard  | In Progress |
-| Product Backlog  | ✓ |
+| Product Backlog  | In Progress |
 | Glossary and Information Sources  | ✓ |
 
 ***Sprint Review***
