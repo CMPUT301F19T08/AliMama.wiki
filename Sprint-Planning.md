@@ -13,7 +13,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | UML Diagrams  | ✓ |
 | User Interface Mockups  | ✓ |
 | Storyboard  | In Progress |
-| Product Backlog  | In Progress |
+| Product Backlog  | ✓ |
 | Glossary and Information Sources  | ✓ |
 
 ***Sprint Review***
@@ -21,7 +21,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Finished User Interface Mockups with Melisse and Tao | Finish the storyboard | I've never done a storyboard before so I actually have no idea what should I do  |
-| Xuechun | I am in progress on Product Backlog and done Glossary Page | I am gonna finish Product Backlog | Not sure what story point is, need to find out |
+| Xuechun | I created Product Backlog and Glossary Page | I am gonna start researching on Firestore | Firestore is hard|
 | Melisse |  |  |  |
 | Tao |  |  |  |
 | Zixuan |  |  |  |
