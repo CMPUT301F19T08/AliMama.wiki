@@ -22,10 +22,10 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Finished User Interface Mockups with Melisse and Tao | Finish the storyboard | I've never done a storyboard before so I actually have no idea what should I do  |
 | Xuechun | I created Product Backlog and Glossary Page | I am gonna start researching on Firestore | Firestore is hard|
+| Xinjian | I worked on Zixuan to work on the UML. | Finish the UML. | Never used ludichart before. |
 | Melisse |  |  |  |
 | Tao |  |  |  |
 | Zixuan |  |  |  |
-| Xinjian |  |  |  |
 
 ### November 4, 2019
 | Planning  | Actual Progress |
@@ -102,10 +102,10 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Updated Javadoc and test case for geolocation maps part | Continue working on updating | UI test for geolocation & maps part |
 | Xuechun | done with UML, done Java doc but in progress with Intent testing on Participant Login Screen and Home Screen | going to finish off Intent testing on the two screens  | Robotium kinda takes time to figure |
+| Xinjian | I did Javadoc for Mood History and Add/Edit Mood. | I will do testing for mood hisotry and add/edit mood. | Don't know how to do unit test. |
 | Melisse |  |  |  |
 | Tao |  |  |  |
 | Zixuan |  |  |  |
-| Xinjian |  |  |  |
 
 
 ### November 18, 2019
