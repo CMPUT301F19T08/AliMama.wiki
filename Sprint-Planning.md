@@ -12,9 +12,20 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | ------------- | ------------- |
 | UML Diagrams  | ✓ |
 | User Interface Mockups  | ✓ |
-| Storyboard  | ✓ |
+| Storyboard  | In Progress |
 | Product Backlog  | ✓ |
 | Glossary and Information Sources  | ✓ |
+
+***Sprint Review***
+
+| Members  | What did you do? | What are you going to do? | What is blocking you? |
+| ------------- | ------------- | ------------- |------------- |
+| Shelly  | I finished User Interface Mockups with Melisse and Tao | Finished the storyboard | I've never done a storyboard before so I actually have no idea what should I do  |
+| Xuechun |  |   |  |
+| Melisse |  |  |  |
+| Tao |  |  |  |
+| Zixuan |  |  |  |
+| Xinjian |  |  |  |
 
 ### November 4, 2019
 | Planning  | Actual Progress |
@@ -35,6 +46,15 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 
 (**Mood Following and Sharing coding parts** include US 05.01.01, US 05.02.01, US 05.03.01)
 
+***Sprint Review***
+
+| Members  | What did you do? | What are you going to do? | What is blocking you? |
+| ------------- | ------------- | ------------- |------------- |
+| Shelly  | I update the User Interface Mockups, Storyboard Sequence, and Product Backlog | Finish the coding part for Geolocation and Maps | Google Map API |
+| Xuechun |  |   |  |
+| Zixuan |  |  |  |
+
+
 ### November 5, 2019
 | Planning  | Actual Progress |
 | ------------- | ------------- |
@@ -42,6 +62,15 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Finish the coding part for Geolocation and Maps | In Progress |
 | Finish the coding part for Moods and Mood History | In Progress |
 | Finish the coding part for Mood Following and Sharing | In Progress |
+
+***Sprint Review***
+
+| Members  | What did you do? | What are you going to do? | What is blocking you? |
+| ------------- | ------------- | ------------- |------------- |
+| Shelly  | Finish the set up of google map API | Connect map to firebase | how to connect maps to firebase |
+| Xuechun |  |   |  |
+| Zixuan |  |  |  |
+
 
 ### November 6, 2019
 
@@ -52,14 +81,43 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Finish the coding part for Moods and Mood History | ✓ |
 | Finish the coding part for Mood Following and Sharing | ✓ |
 
+***Sprint Review***
+
+| Members  | What did you do? | What are you going to do? | What is blocking you? |
+| ------------- | ------------- | ------------- |------------- |
+| Shelly  | Connect map to firebase. Finish the coding part for geolocation and maps | test the geolocation and maps part | Nothing is blocking me at the moment |
+| Xuechun |  |   |  |
+| Zixuan |  |  |  |
+
+
 ### November 7, 2019
 | Planning  | Actual Progress |
 | ------------- | ------------- |
 | Update UML Diagram | ✓ |
 | Javadoc & Test Cases | In Progress. Require each member to finish them at home  |
 
+***Sprint Review***
+
+| Members  | What did you do? | What are you going to do? | What is blocking you? |
+| ------------- | ------------- | ------------- |------------- |
+| Shelly  | Update Javadoc and test case for geolocation maps part | continue working on updating | UI test for geolocation & maps part |
+| Xuechun |  |   |  |
+| Melisse |  |  |  |
+| Tao |  |  |  |
+| Zixuan |  |  |  |
+| Xinjian |  |  |  |
+
+
 ### November 18, 2019
 Discussing the division of work for Project Part 4
+
+***Sprint Review***
+
+| Members  | What did you do? | What are you going to do? | What is blocking you? |
+| ------------- | ------------- | ------------- |------------- |
+| Xuechun |  |   |  |
+| Zixuan |  |  |  |
+
 
 ### November 24, 2019
 | Planning  | Actual Progress |
@@ -71,6 +129,16 @@ Discussing the division of work for Project Part 4
 | UI Re-design | ✓ |
 | Code Refactoring | ✓ |
 | Bug Fixing | ✓ |
+
+***Sprint Review***
+
+| Members  | What did you do? | What are you going to do? | What is blocking you? |
+| ------------- | ------------- | ------------- |------------- |
+| Shelly  | Update Product backlog, sprint planning. Update UI for the program | Update UI for the program | Nothing is blocking me at the moment |
+| Xuechun |  |   |  |
+| Melisse |  |  |  |
+| Tao |  |  |  |
+| Zixuan |  |  |  |
 
 
 ## Division of Work
