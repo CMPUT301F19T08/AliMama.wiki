@@ -71,7 +71,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Shelly  | Finished the set up of google map API | Connect map to firebase | how to connect maps to firebase |
 | Xuechun | I am in progress updating UML |  I am gonna finish off UML updates, two more activities left | Nothing is blocking me currently |
 | Zixuan |  |  |  |
-| Melisse | Currently still working on adding mood to the database and almost done on this part | Tidy up code and mae the user interface more presentable | No blocks |
+| Melisse | Currently still working on adding mood to the database and almost done on this part | Tidy up code and mae the user interface more presentable | Bugs such as mood history screen not working when data base empty |
 
 
 ### November 6, 2019
@@ -119,7 +119,7 @@ Discussing the division of work for Project Part 4
 | ------------- | ------------- | ------------- |------------- |
 | Xuechun | Decided I will be refactoring the code, and update UML. Decided MVP design pattern should be used for the project.  |  going to refactor the code into MVP and update UML |  No idea how to apply MVP| 
 | Zixuan |  |  |  |
-| Melisse | Add more tests to Mood History and Add/Edit mood screens and add javadocs to the refactored code. Add changes to code to reflect feedback| Finish up testing and javadocs | No blocks |
+| Melisse | Add more tests to Mood History and Add/Edit mood screens and add javadocs to the refactored code. Add changes to code to reflect feedback| Finish up testing and javadocs | No blocks for now |
 
 
 ### November 24, 2019
