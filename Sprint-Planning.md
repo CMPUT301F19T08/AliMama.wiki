@@ -79,25 +79,25 @@ Including everything related to the user stories (e.g. back-end development, Jav
 
 Front-End Development: Zixuan, Shelly
  
-| User Stories  | Xuechun | Xinjian | Melisse | Zixuan | Shelly | Tao |
-| ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- |
-| US 01.01.01: Add a mood event| ✓ | ✓ | ✓ | | | |
-| US 01.02.01: Consistent emoticons and colors| ✓ | ✓ | | | | |
-| US 01.03.01: View a mood event| ✓ | | | | | |
-| US 01.04.01: Edit details of a mood event| ✓ | ✓ | ✓ | | | |
-| US 01.05.01: Delete a mood event| ✓ | | | | | |
-| US 02.01.01: Express the reason for a mood event | ✓ | ✓ | ✓ | | | |
-| US 02.02.01: Photograph | | | ✓ | | | |
-| US 02.03.01: Specify the social situation for a mood event| ✓ | ✓ | ✓ | | | |
-| US 03.01.01: A profile with a unique username| ✓ | | | | | |
-| US 04.01.01: View Mood History| ✓ | ✓ | ✓ | | | |
-| US 04.02.01: Filter mood history list| ✓ | ✓ | ✓ | | | |
-| US 05.01.01: Ask permission to follow| | | | ✓ | | ✓ |
-| US 04.02.01: Allow others to follow| | | | ✓ | | ✓ |
-| US 05.03.01: View other's mood history| ✓ | ✓ | ✓ | | | |
-| US 06.01.01: To attach my current location|  | | | | ✓ | |
-| US 06.02.01: Map of friend's mood events|  | | | | ✓ | |
-| US 06.03.01: Map of the user's mood events|  | | | | ✓ | |
+|No.| Description  | Xuechun | Xinjian | Melisse | Zixuan | Shelly | Tao |
+| ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- | ------------- |
+|01| US 01.01.01: Add a mood event| ✓ | ✓ | ✓ | | | |
+|02| US 01.02.01: Consistent emoticons and colors| ✓ | ✓ | | | | |
+|03| US 01.03.01: View a mood event| ✓ | | | | | |
+|04| US 01.04.01: Edit details of a mood event| ✓ | ✓ | ✓ | | | |
+|05| US 01.05.01: Delete a mood event| ✓ | | | | | |
+|06| US 02.01.01: Express the reason for a mood event | ✓ | ✓ | ✓ | | | |
+|07| US 02.02.01: Photograph | | | ✓ | | | |
+|08| US 02.03.01: Specify the social situation for a mood event| ✓ | ✓ | ✓ | | | |
+|09| US 03.01.01: A profile with a unique username| ✓ | | | | | |
+|10| US 04.01.01: View Mood History| ✓ | ✓ | ✓ | | | |
+|11| US 04.02.01: Filter mood history list| ✓ | ✓ | ✓ | | | |
+|12| US 05.01.01: Ask permission to follow| | | | ✓ | | ✓ |
+|13| US 04.02.01: Allow others to follow| | | | ✓ | | ✓ |
+|14| US 05.03.01: View other's mood history| ✓ | ✓ | ✓ | | | |
+|15| US 06.01.01: To attach my current location|  | | | | ✓ | |
+|16| US 06.02.01: Map of friend's mood events|  | | | | ✓ | |
+|17| US 06.03.01: Map of the user's mood events|  | | | | ✓ | |
 ### Other works:
 #### Project Part 2
 |  | Xuechun | Xinjian | Melisse | Zixuan | Shelly | Tao |
