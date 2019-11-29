@@ -25,7 +25,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Xinjian | I worked on Zixuan to work on the UML. | Finish the UML. | Never used ludichart before. |
 | Melisse | Finished User Interface Mockups with Shelly and Tao and worked on Glossary with Ida  | Finish up glossary and wiki page | Figuring out how the github wiki works |
 | Tao |  | Finished User Interface Mockups with Shelly and Melisse | Finish the storyboard | It takes more time than I think
-| Zixuan |  |  |  |
+| Zixuan | Working with Xinjian on the UML | Structure the UML nicely for future reference | Confusion with how to  relate the UML with actual code |
 
 ### November 4, 2019
 | Planning  | Actual Progress |
@@ -52,7 +52,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Updated the User Interface Mockups, Storyboard Sequence, and Product Backlog | Finish the coding part for Geolocation and Maps | Google Map API |
 | Xuechun | I finished coding part for Participant Login Screen and wrote functionalities that require database operations |  I am going to finish updating UML | Nothing is blocking me at this moment  |
-| Zixuan |  |  |  |
+| Zixuan | Finished the ui and functionality for a single user offline | Integrate the activity with database | Trying to understand how does our database class work |
 | Melisse | Finished the mood history screen | Currently working on the add/edit mood screen | Connecting to database when adding mood is difficult |
 
 
@@ -70,7 +70,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Finished the set up of google map API | Connect map to firebase | how to connect maps to firebase |
 | Xuechun | I am in progress updating UML |  I am gonna finish off UML updates, two more activities left | Nothing is blocking me currently |
-| Zixuan |  |  |  |
+| Zixuan | Working on adding contact and accepting requests of others| Finish up the functionalities of the activity | A bug where the added contact doesn't show |
 | Melisse | Currently still working on adding mood to the database and almost done on this part | Tidy up code and mae the user interface more presentable | Bugs such as mood history screen not working when data base empty |
 
 
@@ -89,7 +89,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Connected map to firebase. Finished the coding part for geolocation and maps | Test the geolocation and maps part | Nothing is blocking me at the moment |
 | Xuechun | Finished UML updates, need to proofread though, merged all branches into Master and did a bit testing |  Proof-reading on UML | Nothing is blocking me  |
-| Zixuan |  |  |  |
+| Zixuan | Finished implementing all the functions for FriendPage | Writing testing cases for FriendPage | Testing is very confusing |
 | Melisse | Finished the Mood History screens (for current logged in user as well as friends) and add mood screen and adding a mood to the database and fix any bugs involving these screens| Finish up cleaning user interface | No blocks |
 
 ### November 7, 2019
@@ -107,7 +107,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Xinjian | I did Javadoc for Mood History and Add/Edit Mood. | I will do testing for mood hisotry and add/edit mood. | Don't know how to do unit test. |
 | Melisse | Update javadocs on the Mood History and add UI tests for mood history and add/edit mood screens| Finish testing | Researching more about using robotium |
 | Tao | Updated Javadoc and Unit test of Friends operation parts | Continue working on updating until finish| Unit test is hard |
-| Zixuan |  |  |  |
+| Zixuan | Finished writing the testing for Friendpage | Try to write unit tests | Unit test is completely out of reach |
 
 
 ### November 18, 2019
@@ -118,7 +118,7 @@ Discussing the division of work for Project Part 4
 | Members  | What did you do? | What are you going to do? | What is blocking you? |
 | ------------- | ------------- | ------------- |------------- |
 | Xuechun | Decided I will be refactoring the code, and update UML. Decided MVP design pattern should be used for the project.  |  going to refactor the code into MVP and update UML |  No idea how to apply MVP| 
-| Zixuan |  |  |  |
+| Zixuan | Designing the ui and finding examples online | Follow up with Xuechun on refactoring the code and cleaning on the code for FriendPage on my part | Undecisive of how the make the ui better |
 | Melisse | Add more tests to Mood History and Add/Edit mood screens and add javadocs to the refactored code. Add changes to code to reflect feedback| Finish up testing and javadocs | No blocks for now |
 
 
@@ -139,10 +139,10 @@ Discussing the division of work for Project Part 4
 | ------------- | ------------- | ------------- |------------- |
 | Shelly  | Updated Product backlog, sprint planning. Updated UI for the program | Update UI for the program | Nothing is blocking me at the moment |
 | Xuechun | Done UML, code refactoring into MVP. Done bug fixing for Participant login and Home screen | gonna finish off Javadoc and unit testing on model classes  | too much Javadoc to write |
-| Xinjiain | Did javadoc for the Mood History, Add/Edit Mood and part of mood test. | Finish javadoc and testing. | Don't know how to do unit test. |
+| Xinjian | Did javadoc for the Mood History, Add/Edit Mood and part of mood test. | Finish javadoc and testing. | Don't know how to do unit test. |
 | Melisse | Finish all the testing to do with Mood History screens and Add/Edit mood screen | Make sure all the tests run with the new refactored code and new adjustments | No blocks |
 | Tao | Update javadoc of Friends operation parts, upgrade UI with Zixuan | Finish javadoc | Make sure documentation is not missing anything |
-| Zixuan |  |  |  |
+| Zixuan | Everyone is satisfied with the ui and code refactoring is all done | Keep on with writing Javadocs | Javadocs is really cumbersome |
 
 
 ## Division of Work
