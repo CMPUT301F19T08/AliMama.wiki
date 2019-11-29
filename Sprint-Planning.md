@@ -24,7 +24,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Xuechun | I created Product Backlog and Glossary Page | I am gonna start researching on Firestore | Firestore is hard|
 | Xinjian | I worked on Zixuan to work on the UML. | Finish the UML. | Never used ludichart before. |
 | Melisse | Finished User Interface Mockups with Shelly and Tao and worked on Glossary with Ida  | Finish up glossary and wiki page | Figuring out how the github wiki works |
-| Tao |  |  |  |
+| Tao |  | Finished User Interface Mockups with Shelly and Melisse | Finish the storyboard | It takes more time than I think
 | Zixuan |  |  |  |
 
 ### November 4, 2019
@@ -106,7 +106,7 @@ Division of Work: [User Stories](#user-storiesdetails); [Other works](#Other-wor
 | Xuechun | done with UML, done Java doc but in progress with Intent testing on Participant Login Screen and Home Screen | going to finish off Intent testing on the two screens  | Robotium kinda takes time to figure |
 | Xinjian | I did Javadoc for Mood History and Add/Edit Mood. | I will do testing for mood hisotry and add/edit mood. | Don't know how to do unit test. |
 | Melisse | Update javadocs on the Mood History and add UI tests for mood history and add/edit mood screens| Finish testing | Researching more about using robotium |
-| Tao |  |  |  |
+| Tao | Updated Javadoc and Unit test of Friends operation parts | Continue working on updating until finish| Unit test is hard |
 | Zixuan |  |  |  |
 
 
@@ -141,7 +141,7 @@ Discussing the division of work for Project Part 4
 | Xuechun | Done UML, code refactoring into MVP. Done bug fixing for Participant login and Home screen | gonna finish off Javadoc and unit testing on model classes  | too much Javadoc to write |
 | Xinjiain | Did javadoc for the Mood History, Add/Edit Mood and part of mood test. | Finish javadoc and testing. | Don't know how to do unit test. |
 | Melisse | Finish all the testing to do with Mood History screens and Add/Edit mood screen | Make sure all the tests run with the new refactored code and new adjustments | No blocks |
-| Tao |  |  |  |
+| Tao | Update javadoc of Friends operation parts, upgrade UI with Zixuan | Finish javadoc | Make sure documentation is not missing anything |
 | Zixuan |  |  |  |
 
 
